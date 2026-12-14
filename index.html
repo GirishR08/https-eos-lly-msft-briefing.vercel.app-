@@ -1,0 +1,349 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LLY — Keep or Sell | EOS 2026 Briefing</title><meta name="claude:search" content="Interactive investment briefing arguing to keep Eli Lilly (LLY) stock. A Robinhood-style scrubbable chart of money invested since Sept 1, a valuation heat map against peers, and a correlation heat map of every stock in a class portfolio, plus risk and price target tools. White editorial layout.">
+<style>
+:root{--bg:#fff;--soft:#f4f6f8;--ink:#14202b;--mute:#66727e;--g:#0b5d43;--g2:#e3f1ea;--red:#b3261e;--line:#e3e7eb;--gold:#b8860b;--serif:"Iowan Old Style","Palatino Linotype",Charter,Georgia,serif;--sans:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Inter,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font:16px/1.65 var(--sans);background:var(--bg);color:var(--ink);font-variant-numeric:tabular-nums;-webkit-font-smoothing:antialiased}
+a{color:var(--g)}:focus-visible{outline:2px solid var(--g);outline-offset:2px}
+nav{position:sticky;top:0;z-index:9;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);display:flex;gap:4px;overflow-x:auto;padding:0 14px}
+nav a{color:var(--mute);text-decoration:none;font-size:14px;padding:13px 10px;white-space:nowrap;border-bottom:2px solid transparent}
+nav a:hover,nav a.on{color:var(--ink);border-bottom-color:var(--g)}
+@media(min-width:1100px){body{padding-left:200px}nav{position:fixed;left:0;top:0;bottom:0;width:200px;flex-direction:column;gap:0;padding:36px 0 0 28px;border-bottom:0;border-right:1px solid var(--line);background:#fff;backdrop-filter:none}
+nav a{padding:6px 0;border-bottom:0;font-size:14px}nav a.on{font-weight:600}nav a.on::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--g);margin-right:8px}}
+.wrap{max-width:860px;margin:0 auto;padding:0 24px}
+header{padding:72px 0 8px}
+.eyebrow{margin:0;color:var(--mute);font-size:14px}
+h1{font:600 clamp(40px,7vw,68px)/1.02 var(--serif);letter-spacing:-.025em;margin:14px 0 0}
+.hero{display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:end;margin-top:36px}@media(max-width:760px){.hero{grid-template-columns:1fr;gap:24px}}
+.bigmoney{font:600 clamp(52px,9vw,96px)/1 var(--serif);letter-spacing:-.03em;color:var(--g)}
+.bigmoney small{display:block;font:400 15px var(--sans);color:var(--mute);letter-spacing:0;margin-bottom:10px}
+.vs{margin:0}.vs div{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-bottom:1px solid var(--line);font-size:15px}.vs dt{color:var(--mute)}.vs dd{margin:0;font-weight:600}
+header .src{margin:14px 0 0}
+section{padding:80px 0 0}
+h2{font:600 clamp(26px,4vw,34px)/1.15 var(--serif);letter-spacing:-.015em;margin:0}
+h2+p.sub{margin:8px 0 0;color:var(--mute);font-size:16px;max-width:60ch}
+h3{font:600 17px/1.3 var(--sans);margin:0 0 6px}
+.card{border-top:1px solid var(--line);padding:22px 0 4px;margin-top:22px}
+.card>b:first-child{font-size:15px}
+.card:has(input),.card:has(.tabs),.card.todo{border:0;background:var(--soft);border-radius:12px;padding:22px;margin-top:22px}
+.card.todo,.todo{background:#fff8e1;border-left:3px solid #e0b020;border-radius:6px;padding:10px 14px;font-size:14px;color:#4a3c08}
+.todo[style*="inline"],span.todo{display:inline;padding:2px 8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:0 32px;margin-top:22px}
+.kpi{padding:14px 0;border-top:1px solid var(--line)}.kpi span{font-size:13px;color:var(--mute)}
+.kpi b{display:block;font:600 30px/1.2 var(--serif);letter-spacing:-.01em}.kpi i{display:block;font-style:normal;font-size:13px;color:var(--mute)}
+.pos{color:var(--g)}.neg{color:var(--red)}
+.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:0 40px;margin-top:10px}
+.why .card{margin:0;margin-top:22px}.why .n{display:none}.why p{margin:0;font-size:15px;color:#2b3844}
+.src{font-size:13px;color:var(--mute)}
+table{border-collapse:collapse;width:100%;font-size:14px}th,td{padding:10px 10px;border-bottom:1px solid var(--line);text-align:right}th:first-child,td:first-child{text-align:left;padding-left:0}th:last-child,td:last-child{padding-right:0}
+th{font-weight:500;font-size:13px;color:var(--mute)}tr.me td{background:var(--g2);font-weight:600}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:0 40px}@media(max-width:760px){.two{grid-template-columns:1fr}}
+.tabs{display:flex;gap:6px;margin:0 0 6px}.tabs button{border:1px solid var(--line);background:#fff;border-radius:99px;padding:6px 16px;cursor:pointer;font:inherit;font-size:14px}.tabs button.on{background:var(--g);color:#fff;border-color:var(--g)}
+label{display:block;font-size:13px;color:var(--mute);font-weight:500}input[type=number]{width:100%;padding:8px 10px;border:1px solid var(--line);border-radius:8px;font:inherit;margin-top:3px;background:#fff}
+input[type=range]{accent-color:var(--g)}
+.tip{position:absolute;pointer-events:none;background:var(--ink);color:#fff;font-size:12px;padding:6px 9px;border-radius:6px;display:none;white-space:nowrap;z-index:5}
+.heat td{text-align:center}.ok{color:var(--g);font-weight:700}.bad{color:var(--red);font-weight:700}
+#growth .card:first-of-type{border-top:0;padding-top:0;margin-top:20px}
+details summary{cursor:pointer;font-weight:600;padding:12px 0;border-top:1px solid var(--line)}
+footer{padding:80px 0 72px;color:var(--mute);font-size:13px}
+.lede{font-size:18px;color:var(--mute);margin:14px 0 0;max-width:52ch}
+.rhwrap{padding:36px 0 0}
+.rh{--c:#0a8f62}.rhv{font:600 clamp(44px,8vw,76px)/1 var(--serif);letter-spacing:-.02em}
+.rhc{font-size:18px;font-weight:600;margin-top:8px}.rhd{font-size:14px;color:var(--mute);min-height:22px}
+#gc{margin-top:18px}.ranges{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px;border-top:1px solid var(--line);padding-top:14px}
+.ranges button,.chips button{border:0;background:transparent;font:600 14px var(--sans);color:var(--mute);padding:7px 14px;border-radius:99px;cursor:pointer}
+.ranges button:hover,.chips button:hover{background:var(--soft)}.ranges button.on{background:var(--c);color:#fff}
+.opts{display:flex;flex-wrap:wrap;gap:14px 22px;align-items:center;margin-top:20px;padding:14px 18px;background:var(--soft);border-radius:12px}
+.amt{display:flex;align-items:center;gap:8px;font-size:15px;color:var(--ink);font-weight:500}.amtbox{display:inline-flex;align-items:center;background:#fff;border:1px solid var(--line);border-radius:8px;padding:0 4px 0 10px;font-weight:600}
+.amtbox input{border:0;width:110px;margin:0;padding:8px 6px;font:600 16px var(--sans);outline:0;background:transparent}
+.chips{display:flex;gap:2px}.chips button{color:var(--g)}.tog{display:flex;align-items:center;gap:8px;font-size:15px;color:var(--ink);font-weight:500;margin-left:auto;cursor:pointer}
+.dot.sp{display:inline-block;width:18px;height:0;border-top:3px dotted #9aa5ae;vertical-align:middle}
+.rhs{font-size:14px;color:var(--mute);margin:12px 0 0;min-height:22px}.rhs b{color:var(--ink)}
+.rstats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:0 28px;margin-top:10px}.rstats div{padding:12px 0;border-top:1px solid var(--line)}.rstats span{display:block;font-size:13px;color:var(--mute)}.rstats b{font:600 22px var(--serif)}
+.rhwrap .src{margin-top:14px}
+.chmtools{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;margin:0 0 10px;font-size:14px}.chmtools label{max-width:100%}.chmtools select{max-width:60vw;font:inherit;padding:5px 8px;border:1px solid var(--line);border-radius:8px;background:#fff}
+.chmwrap{overflow-x:auto}table.chm{border-collapse:separate;border-spacing:2px;width:100%;min-width:720px;font-size:11px}table.chm th{font-weight:600;color:var(--mute);padding:2px;text-align:center;white-space:nowrap;border:0}
+table.chm th.r{text-align:right;padding-right:8px;cursor:pointer;color:var(--ink)}table.chm th.r:hover,table.chm th.c:hover{text-decoration:underline}table.chm th.c{cursor:pointer;color:var(--ink)}
+table.chm td{height:34px;text-align:center;border-radius:4px;padding:0;border:0;font-variant-numeric:tabular-nums}table.chm td.sel{outline:2px solid var(--ink);outline-offset:-2px}
+table.chm th.me,table.chm th.sel{color:var(--g);text-decoration:underline}table.chm td.x{background:transparent;color:var(--mute);font-size:11px}
+.wtools{display:flex;gap:12px;align-items:center;margin:0 0 12px;flex-wrap:wrap}.wtools input{flex:1;min-width:160px;accent-color:var(--ink)}.wbtn{border:1px solid var(--line);background:#fff;border-radius:8px;padding:6px 12px;cursor:pointer;font:inherit}.wwhen{font-weight:700;min-width:64px;text-align:right}
+.wall{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:6px}.tile{border:0;border-radius:8px;padding:7px 9px 6px;text-align:left;cursor:pointer;min-height:66px;display:flex;flex-direction:column;justify-content:space-between;font:inherit}.tile.alt{outline:2px dashed var(--ink);outline-offset:-3px}.tile .tk{font-weight:700;font-size:19px;line-height:1}.tile .rt{font-size:17px;font-variant-numeric:tabular-nums}.tile .own{font-size:12px;opacity:.85}
+.wlegend{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:12px;font-size:13px;color:var(--mute)}.wbar{width:200px;height:10px;border-radius:5px;background:linear-gradient(90deg,#d93c2f,#fff,#0a8f62)}
+@media(max-width:700px){#pitch table,#pitch+* table,details table{display:block;overflow-x:auto;max-width:100%}}
+.chmread{margin-top:12px;font-size:15px;color:#2b3844}.chmread b{color:var(--ink)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<nav><a href="#top">Overview</a><a href="#growth">$10k growth</a><a href="#verdict">Verdict</a><a href="#why">Why keep</a><a href="#risk">Risk</a><a href="#value">Valuation</a><a href="#target">Price target</a><a href="#story">Earnings</a><a href="#watch">Watch list</a><a href="#pitch">New pitch</a><a href="#video">Video</a><a href="#test">Model test</a><a href="#sources">Sources</a></nav>
+<header id="top"><div class="wrap"><p class="eyebrow">Quantitative Finance and AI final project by Girish Raju</p>
+<h1>Keep Eli Lilly (LLY)</h1>
+<p class="lede">What happened to money put into LLY on Sept 1, 2026, the day our class started "investing".</p>
+<div hidden><span id="hv"></span><span id="h1"></span><span id="h2"></span><span id="h3"></span><span id="h4"></span></div>
+<section id="growth" class="rhwrap">
+<div class="rh" id="rh"><div class="rhv" id="rhv"></div><div class="rhc" id="rhc"></div><div class="rhd" id="rhd"></div>
+<div id="gc"></div><div class="ranges" id="rng"></div></div>
+<div class="opts"><label class="amt">If you had invested <span class="amtbox">$<input type="number" id="amt" value="10000" min="1" step="100" aria-label="Amount invested in dollars"></span></label>
+<span class="chips" id="chips"><button data-v="1000">$1,000</button><button data-v="10000">$10,000</button><button data-v="100000">$100,000</button></span>
+<label class="tog"><input type="checkbox" id="cmp" checked> Compare with S&amp;P 500 <span class="dot sp"></span></label></div>
+<p class="rhs" id="rhs"></p>
+<div class="rstats" id="rhr"></div>
+<p class="src" id="gsrc"></p>
+<div class="card"><b>Key moments</b><table id="ev"></table></div></section>
+</div></header>
+<div class="wrap">
+
+
+<section id="verdict"><h2>The verdict</h2><p class="sub">Part 1 · Your decision, price target and trigger</p>
+<div class="grid"><div class="kpi"><span>Decision</span><b class="pos">KEEP</b><i>goal: hold in the portfolio</i></div>
+<div class="kpi"><span>12-month price target</span><b id="vt">—</b><i id="vtu"></i></div>
+<div class="kpi"><span>Last close (12/8/2026)</span><b id="lc"></b><i>Yahoo Finance</i></div>
+<div class="kpi"><span>Trigger to sell</span><b style="font-size:15px;line-height:1.3">Quarterly revenue growth below 20%</b><i>Q3 2026 was +39% (Yahoo)</i></div></div>
+<div class="card"><p style="margin:0"><b>My decision: keep Eli Lilly.</b> Since Sept 1 it is up about 22.9% while the S&amp;P 500 is down about 4.7%, and it did that with a beta near 0.3, so it earned that return without moving like the market. The reason is growth: third-quarter revenue rose 39% on Mounjaro and Zepbound, and management raised its 2026 forecast. My 12-month target is about <b>$1,707</b>. I got it by taking next-year EPS implied by Yahoo's forward P/E ($1,424.10 ÷ 28.23 = $50.45), growing it 20% to reflect a year more of earnings (my assumption, below Lilly's recent growth), and multiplying by today's forward P/E of 28.2. That is about 20% above the Dec 8 close, with a bear case of $1,332 (22×) and a bull case of $1,937 (32×). I would sell if quarterly revenue growth falls below 20% year over year, because the high P/E is only justified while growth stays far above the market's.</p></div></section>
+
+<section id="why"><h2>Why keep it</h2><p class="sub">Six reasons, each backed by a number from this page</p>
+<div class="why">
+<div class="card"><h3><span class="n">1</span>It is beating the market</h3><p>$10k became <b id="w1a"></b> vs <b id="w1b"></b> in SPY. The S&amp;P 500 fell while LLY climbed, so the gain is stock-specific, not a rising tide.</p></div>
+<div class="card"><h3><span class="n">2</span>It diversifies the portfolio</h3><p>Beta is <b id="w2a"></b> over our holding period (Yahoo's 5-year beta: <b>0.40</b>) and correlation with SPY is just <b id="w2b"></b>. In the market's slide LLY's worst drop was <b id="w2c"></b> vs <b id="w2d"></b> for SPY.</p></div>
+<div class="card"><h3><span class="n">3</span>The latest earnings beat and raised</h3><p>Q3 revenue +39% to $24.4B, adjusted EPS $7.48, and full-year revenue guidance raised to $91–92B from $85–87B. The stock rose <b id="w3"></b> on report day (10/29).</p></div>
+<div class="card"><h3><span class="n">4</span>Rare profitability at this size</h3><p>Gross margin 83.9% in Q3. Operating margin has climbed from 30% (FY2023) to 46% (FY2025), and free cash flow swung from −$3.2B to +$6.0B.</p></div>
+<div class="card"><h3><span class="n">5</span>Long runway left</h3><p>Management says only ~1 in 10 U.S. patients and ~2 in 100 abroad are reached. Oral Foundayo launched in April and is already $184M a quarter, with &gt;80% of its revenue from new patients.</p></div>
+<div class="card"><h3><span class="n">6</span>The price is rich but explainable</h3><p>Trailing P/E 46 looks high, but forward P/E is 28 and PEG is 1.27 (Yahoo). Trailing earnings are depressed by one-time IPR&amp;D charges ($4.57/share in Q3).</p></div></div>
+<div class="card"><b>What would change the call (be ready to defend)</b><ul style="margin:6px 0 0"><li>Net price keeps falling faster than volume grows (Q3: price −15%, volume +53%).</li><li>Medicare/Medicaid mix and 2027 price negotiation pull net price lower.</li><li>Valuation is a premium to peers (see below), so any growth miss hurts more.</li></ul></div>
+<p class="src">Sources: Yahoo Finance price history, statistics, financials (retrieved Oct–Dec 2026); Lilly Q3-2026 8-K, SEC EDGAR (10/29/2026); Zacks / 24-7 Wall St. earnings coverage; analyst commentary via Reuters &amp; STAT.</p></section>
+
+
+<section id="risk"><h2>Risk and return</h2><p class="sub">Sept 1 – Dec 8, 2026 (our holding period) · Yahoo Finance daily adjusted closes</p>
+<div class="grid" id="kp"></div>
+<div class="card"><table id="stats"></table>
+<p class="src">Volatility = st. dev. of daily returns × √252 (so LLY's price moved about <span id="volx"></span> a year at this pace). Beta = Cov(LLY, SPY) ÷ Var(SPY). Sharpe = (average daily return × 252 − risk-free) ÷ volatility; risk-free 4.04% (13-week T-bill, Yahoo ^IRX). Max drawdown = biggest peak-to-trough fall. A three-month window is short, so treat annualized figures as descriptive, not predictive.</p>
+<p><b>Return attribution</b> — of LLY's <span id="at"></span>:</p><div id="attr"></div></div>
+<div class="card"><b>Drawdown from running peak</b><div id="dd"></div></div>
+<div class="card" id="chmcard"><b>Heat map: every stock in our class portfolio</b>
+<p style="margin:6px 0 2px"><b>Shout-out to James: this heat-map wall is based on his briefing.</b></p>
+<p class="src" style="margin:4px 0 10px">Each tile is one stock's return since the Sept 1 close. Green is up, red is down, and a deeper color is a bigger move. Drag the slider (or press Play) to rewind the wall to any day, and tap a tile for details.</p>
+<div class="wtools"><button class="wbtn" id="wplay">&#9654; Play</button><input type="range" id="wrng" min="1" max="69" value="69" aria-label="Pick a date"><span id="wwhen" class="wwhen"></span></div>
+<div class="wall" id="wall"></div>
+<div class="wlegend"><span>&minus;25%</span><span class="wbar"></span><span>+25%</span><span>Colors cap at &plusmn;25%. Tiles keep today's order so you can watch them change.</span></div>
+<div class="chmread" id="wread"></div>
+<p class="src">Layout idea borrowed from James's briefing (heat-map wall with a time slider). Prices: Yahoo Finance daily closes, Sept 1 to Dec 8, 2026, as listed in the class briefing; LLY matches our own Yahoo download exactly. Dashed tile = Microsoft, my Part 2 pick, shown for comparison only (not in the class portfolio). NVIDIA is held twice (Lillian, Coley), so there are 16 stocks.</p></div>
+<div class="card"><b>On the market's worst days</b> <span class="src">(days SPY fell more than 1%)</span><table id="dn"></table><p class="src" id="dns"></p></div></section>
+
+<section id="value"><h2>Valuation: expensive or cheap?</h2><p class="sub">Yahoo Finance multiples, today vs when we bought vs competitors</p>
+<div class="card"><table id="vtab"></table>
+<p class="src">“When we bought” = Yahoo's 9/30/2026 quarter-end snapshot (closest to Sept 1). Competitor figures: Yahoo Finance key-statistics pages, captured Oct 16–20, 2026. MRK's trailing P/E is inflated by one-time charges; forward P/E is the cleaner comparison.</p></div>
+<div class="card"><b>Reading it</b><p style="margin:6px 0 0">LLY trades at roughly 2–4× the EV/EBITDA of these peers (34.7 vs 8.2–15.7), so it is <u>not cheap</u>. The bet is that earnings keep compounding fast enough to grow into the multiple: Q3 revenue grew 39% year over year, and Yahoo's PEG ratio sits near 1.3. My view: expensive, but not unreasonable. The multiple is high, yet profits are growing so fast that the forward P/E (28) is far below the trailing P/E (46).</p></div></section>
+
+<section id="target"><h2>12-month price target</h2><p class="sub">Next-year EPS × a target P/E. You choose the multiples and explain them.</p>
+<div class="card"><div class="grid">
+<div><label>EPS at target date ($) — implied next-year EPS × 1.20 (my 20% growth assumption)</label><input type="number" id="eps" step="0.01"></div>
+<div><label>Bear P/E (your assumption)</label><input type="number" id="pb" value="22"></div>
+<div><label>Base P/E (starts at today's forward P/E)</label><input type="number" id="pm" value="28.2"></div>
+<div><label>Bull P/E (your assumption)</label><input type="number" id="pu" value="32"></div></div>
+<div class="grid" id="tg"></div>
+<p class="src">Defaults: EPS = ($1,424.10 ÷ 28.23 from Yahoo's forward P/E, 12/9/2026) × 1.20, where the 20% is my growth assumption. Lilly's own 2026 non-GAAP EPS guidance is $35–36 (Q3 release); next-year EPS in Yahoo's forward P/E is analyst consensus. Bear 22× / base 28.2× (today's forward P/E) / bull 32× are my assumptions: bear = the multiple shrinks toward a big-pharma average, bull = growth keeps surprising.</p></div></section>
+
+<section id="story"><h2>Earnings, rates, competition</h2><p class="sub">The “why” behind the numbers</p>
+<div class="two"><div class="card"><b>Earnings (Q3 2026)</b><p>Revenue $24.4B (+39%) · Mounjaro $10.7B (+65%) · Zepbound $5.4B (+~48%) · gross margin 83.9% · adj. EPS $7.48 vs ~$5.4–6.7 expected · stock reaction: <b id="s1"></b> in the session.</p></div>
+<div class="card"><b>The economy</b><p>10-year Treasury yield 4.97% and VIX 21 (Yahoo, 12/9/2026). Higher rates cut the present value of far-off growth, which is why a premium-multiple stock is rate-sensitive.</p><p>Rates matter to LLY mostly through its valuation: a higher discount rate lowers what future profits are worth today. Demand for its drugs depends on prescriptions and insurance coverage, not on interest rates.</p></div>
+<div class="card"><b>Competition &amp; moat</b><p>Novo's oral Wegovy came first, but Lilly's Foundayo needs no food/water restrictions and launched within three months. Moat = scale in manufacturing, two blockbuster injectables, and a deep pipeline (retatrutide).</p></div>
+<div class="card"><b>What the market expects</b><p>At a 28× forward P/E and ~1.27 PEG, the market is pricing years of 20%+ earnings growth. That looks realistic for now (revenue +39%, guidance raised), but it has to last for years, which is why my sell trigger is growth below 20%.</p></div></div></section>
+
+<section id="watch"><h2>Watch it, don't worry about it</h2><p class="sub">The biggest risk is falling price per dose. Here is why it deserves attention but not alarm.</p>
+<div class="why">
+<div class="card"><h3>What is happening</h3><p>Lilly sells far more doses at lower prices. In Q3, worldwide volume rose 53% while realized price fell 15% (U.S. −7%, outside the U.S. −29%).</p></div>
+<div class="card"><h3>Why it is not alarming</h3><p>Revenue still grew 39%. A price cut only hurts revenue if volume fails to keep up, and volume is growing about <b id="cush"></b> faster than it has to. With ~84% gross margin there is also room to absorb cuts.</p></div>
+<div class="card"><h3>What would make us worry</h3><p>Volume growth slowing toward the break-even level on the right, while Medicare/Medicaid mix and 2027 price negotiation push net price lower. My trigger: volume growth under 25% for two quarters in a row, because the cushion over the break-even would then be thin.</p></div></div>
+<div class="card"><b>Break-even calculator</b><p style="margin:4px 0 8px">If net price falls by…</p><input type="range" id="pcut" min="5" max="50" step="1" value="15" style="width:100%">
+<p style="margin:8px 0 0"><b id="pcv">15%</b> price cut → volume must grow <b id="bev"></b> just to keep revenue flat. Q3 actual volume growth was <b>53%</b> (<b id="bex"></b> the break-even).</p></div></section>
+
+<div class="wrap" style="padding:0"><div class="part">Part 2</div></div>
+<section id="pitch" style="padding-top:8px"><h2>New pitch: Microsoft (MSFT)</h2><p class="sub">Information technology · a different sector from LLY (healthcare)</p>
+<div class="card"><p style="margin:0"><b>What it is.</b> Microsoft sells software and cloud computing. Its biggest pieces are Azure (cloud infrastructure), Microsoft 365 and Dynamics (business software), LinkedIn, Windows and gaming. Revenue was $331.8B in fiscal 2026 (year ended June), up 17.8%, with a 46.8% operating margin (Yahoo).</p>
+<p><b>My pitch: buy a small position (about 5% of the portfolio), not a big one.</b> The stock is down about 4.6% since Sept 1 and trades at a forward P/E of 21.9, the lowest of the last six quarters on Yahoo (it was 33.5 a year ago), while revenue is still growing 18% and margins are near 47%. It is also a different business from Lilly: when AI stocks fell in November, Lilly was not exposed, and Microsoft was.</p>
+<p><b>What my DCF says, honestly.</b> My Base case is about <b>$300 a share</b>, below the $439.91 price. Only the Bull case (18% growth for five years, 48% margins, low reinvestment) gets above the price, at about $493. So today's price already assumes things go very well. That is why I only recommend a small starting position, and why valuation is risk #1.</p></div>
+<div class="grid" style="margin-top:12px"><div class="card"><b>Three risks, ranked</b><ol style="margin:8px 0 0 18px;padding:0"><li><b>AI spending may not pay off.</b> Capex was $115.9B in FY2026 and $135.9B over the last twelve months, so free cash flow fell to about $60B even as operating cash flow rose to $195.9B. If AI revenue disappoints, that spending becomes a drag.</li><li><b>It is priced for good news.</b> The DCF Base case is below the price, and the stock still moves with AI sentiment (down 18.9% from peak to trough since Sept 1, more than the S&amp;P's).</li><li><b>Higher rates.</b> The 10-year yield is 4.88% and the Fed raised rates again Dec 9. A one-point rise in the discount rate cuts my Base value by about 14% (see the rate slider).</li></ol></div>
+<div class="card"><b>Bear case and strongest reason</b><p style="margin:8px 0 0"><b>Bear:</b> growth slows to 9%, margins slip to 40%, and reinvestment stays high, which gives about <b>$115</b> a share, about 74% below today's price. That is why this is a small position, not a core one.</p><p><b>Strongest reason to buy:</b> a business with 47% operating margins, $196B of operating cash flow and an AAA balance sheet, growing 18%, now at its cheapest multiple in over a year.</p></div></div>
+<div class="card"><b>How it fits our portfolio</b><p style="margin:6px 0 0">Over Sept 1 to Dec 8, Microsoft's daily moves had a correlation of 0.50 with an equal-weight version of the class portfolio, so it diversifies somewhat but not much, since the class already holds NVIDIA (twice), Broadcom, Oracle, Apple, Palantir and Take-Two. Use the portfolio-impact tool below to change the weight.</p>
+<div style="overflow-x:auto"><table style="margin-top:8px"><tr><th>Sept 1 – Dec 8, 2026</th><th>Return</th><th>Volatility</th><th>Beta vs S&amp;P</th><th>Max drawdown</th></tr><tr><td>Microsoft (MSFT)</td><td>-4.6%</td><td>29.7%</td><td>0.87</td><td>-18.9%</td></tr><tr><td>Eli Lilly (LLY)</td><td>+22.8%</td><td>29.1%</td><td>0.30</td><td>-6.7%</td></tr><tr><td>S&P 500</td><td>-4.9%</td><td>19.5%</td><td>1.00</td><td>-11.6%</td></tr></table></div>
+<p class="src">Daily Yahoo Finance closes; beta against the S&amp;P 500 index (^GSPC). Yahoo's published 5-year monthly beta for MSFT is 1.06, higher than my 0.87: Yahoo uses five years of monthly returns, mine uses about three months of daily returns in a market that fell, so the numbers are not directly comparable.</p></div>
+<div class="card"><b>Valuation vs peers (Yahoo Finance)</b><div style="overflow-x:auto"><table><tr><th>Company</th><th>Forward P/E</th><th>Trailing P/E</th><th>EV/EBITDA</th><th>Beta (5Y)</th><th>Data date</th></tr>
+<tr class="me"><td><b>Microsoft</b></td><td>21.9</td><td>24.9</td><td>14.8</td><td>1.06</td><td>12/12/2026</td></tr>
+<tr><td>Alphabet</td><td>17.5</td><td>14.0</td><td>10.2</td><td>1.20</td><td>12/12/2026</td></tr>
+<tr><td>Amazon</td><td>23.5</td><td>20.4</td><td>11.4</td><td>1.46</td><td>12/12/2026</td></tr>
+<tr><td>Oracle</td><td>11.9</td><td>15.2</td><td>11.6</td><td>1.81</td><td>12/12/2026</td></tr></table></div>
+<p class="src">All four rows are from Yahoo Finance key-statistics pages, pulled 12/12/2026. Microsoft trades at a higher forward P/E than all three peers, which is another reason I only want a small position.</p></div>
+<details style="margin-top:16px" open><summary style="cursor:pointer;font-weight:600;padding:10px 0" open>Open the DCF engine, portfolio-impact tool and 3-year financials</summary>
+<div class="card"><div class="tabs" id="ctabs"></div><div class="grid" id="dcfin"></div>
+<p style="margin:16px 0 0">Value per share <b id="dv" style="font-size:34px"></b> &nbsp; upside <b id="du"></b></p><div id="ff"></div></div>
+<div class="card"><b>Sensitivity — value per share</b><table class="heat" id="sens"></table><p class="src">Rows: discount rate. Columns: long-term growth. Green = above price.</p></div>
+<div class="two"><div class="card"><b>If rates rise…</b><p>Discount rate +<b id="rv"></b>%</p><input type="range" id="rate" min="0" max="3" step="0.25" value="1" style="width:100%"><p>Value <b id="rval"></b> (<span id="rchg"></span>)</p></div>
+<div class="card"><b>Portfolio impact of the new stock</b><div class="grid" style="margin-top:0">
+<div><label>Portfolio vol (%)</label><input type="number" id="pv" value="21.4"></div><div><label>Portfolio beta</label><input type="number" id="pbeta" value="0.97" step=".01"></div>
+<div><label>New stock vol (%)</label><input type="number" id="nsv" value="29.7"></div><div><label>New stock beta</label><input type="number" id="nsb" value="0.87" step=".01"></div>
+<div><label>Correlation</label><input type="number" id="pc" value="0.50" step=".01"></div><div><label>Weight (%)</label><input type="number" id="pw" value="5"></div></div>
+<p>Vol <b id="nv"></b> (was <span id="ov"></span>) · Beta <b id="nb"></b> (was <span id="ob"></span>)</p></div></div>
+<div class="card"><b>Three-year financials — MSFT (Yahoo Finance annual statements)</b><div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr))"><div id="fc1"></div><div id="fc2"></div><div id="fc3"></div></div>
+<p class="src">FY2024–FY2026 (years end June 30), $B. Operating margin = operating income ÷ revenue. Free cash flow = operating cash flow − capex ($118.6B−$44.5B, $136.2B−$64.6B, $182.9B−$116.0B). Retrieved 12/12/2026. Free cash flow is falling because capex is growing faster than operating cash flow.</p></div>
+<div class="card"><b>Credit &amp; interest coverage</b><table><tr><td>Credit rating</td><td>AAA (S&amp;P) / Aaa (Moody's), stable outlook. Moody's affirmed it in Aug 2026, and Bloomberg (via Business Standard, 10/30/2026) reported Microsoft as one of only two U.S. companies with AAA from both agencies. Sources: PitchBook/Morningstar, Business Standard</td></tr><tr><td>Total debt (Q3 2026)</td><td>$133.9B incl. leases; cash $64.5B (Yahoo, 9/30/2026)</td></tr><tr><td>Operating income, TTM</td><td>$163.2B (Yahoo)</td></tr><tr><td>Net finance expense, TTM ($B)</td><td><input type="number" id="intx" step=".001" value="0.154"> <span class="src">Yahoo "Total Net Finance Income/Expense", −$154M</span></td></tr><tr><td>Interest coverage</td><td id="cov">—</td></tr></table></div></details></section>
+
+<section id="video"><h2>Related video</h2><div class="card"><div id="vid" style="margin-top:0"></div>
+<p style="margin:10px 0 0"><b>Meta and Microsoft defend AI capex spend post-DeepSeek</b> (CNBC, 2 min 23 sec).</p>
+<p class="src">Why it matters for my pitch: this is my risk #1. Microsoft is spending well over $100B a year on AI infrastructure, and the clip covers how Microsoft and Meta defend that spending and whether it will pay off. The clip is older than the latest quarter, so use it for the debate, and use the numbers above for the current facts. If the player does not load, <a href="https://www.youtube.com/watch?v=uKdI8s6xe1U" target="_blank" rel="noopener">watch it on YouTube</a>.</p></div></section>
+
+<section id="test"><h2>Model test</h2><div class="card"><table>
+<tr><td>My beta vs SPY, holding period (Sept 1–Dec 8)</td><td id="mb"></td></tr>
+<tr><td>My beta vs SPY, Aug 3–Dec 8</td><td id="mb2"></td></tr>
+<tr><td>Yahoo Finance published beta (5Y monthly, 12/9/2026)</td><td><b>0.40</b></td></tr>
+<tr><td>Why they differ</td><td style="text-align:left">Yahoo uses five years of <i>monthly</i> returns; mine uses ~3 months of <i>daily</i> returns. A short, falling-market window and different frequency both move beta; both say LLY moves far less than the market.</td></tr>
+<tr><td>Site DCF, Microsoft (Base case)</td><td id="wd"></td></tr>
+<tr><td>Spreadsheet DCF (Base case)</td><td><input type="number" id="sd" step=".01" value="300.38" placeholder="from MSFT_DCF.xlsx"></td></tr>
+<tr><td>Match to the cent?</td><td id="mt">—</td></tr></table></div></section>
+
+<section id="sources"><h2>Sources &amp; build log</h2><div class="card"><table><tr><th>Data</th><th>Source</th><th>As of</th></tr>
+<tr><td>LLY &amp; SPY daily adjusted close</td><td>Yahoo Finance — Historical Data</td><td>12/9/2026 (through 12/8 close)</td></tr>
+<tr><td>Beta, P/E, EV/EBITDA, margins, 52-wk range</td><td>Yahoo Finance — Statistics (LLY)</td><td>12/9/2026</td></tr>
+<tr><td>NVO, MRK, PFE multiples</td><td>Yahoo Finance — Statistics</td><td>10/16–10/20/2026</td></tr>
+<tr><td>LLY FY2023–25 revenue, op. income, FCF</td><td>Yahoo Finance — Financials, Cash Flow</td><td>Oct 2026</td></tr>
+<tr><td>MSFT daily adjusted close (Aug 31 – Dec 8)</td><td>Yahoo Finance — Historical Data</td><td>12/12/2026</td></tr>
+<tr><td>MSFT statistics, FY2024–26 revenue, operating income, operating cash flow, capex, debt and cash</td><td>Yahoo Finance — Statistics, Financials, Cash Flow</td><td>12/12/2026</td></tr>
+<tr><td>10-year Treasury yield 4.88%</td><td>Yahoo Finance ^TNX</td><td>12/11/2026</td></tr>
+<tr><td>Alphabet, Amazon, Oracle multiples</td><td>Yahoo Finance — Statistics</td><td>12/12/2026</td></tr>
+<tr><td>Risk-free rate (13-wk T-bill)</td><td>Yahoo Finance ^IRX</td><td>10/6/2026</td></tr>
+<tr><td>Class portfolio daily closes (16 stocks), Sept 1 – Oct 1</td><td>Mrs. Merrick's October Report (Yahoo Finance closes); LLY cross-checked against our own Yahoo data</td><td>10/2/2026</td></tr>
+<tr><td>Q3 2026 results &amp; guidance</td><td>Lilly 8-K, SEC EDGAR</td><td>10/29/2026</td></tr></table>
+<p style="margin:12px 0 0"><b>Build log: how I made this</b></p>
+<p style="margin:6px 0 0;font-size:15px">I built this site with Claude (Anthropic), which my teacher allowed for this project. I gave it the assignment PDFs, told it to use Yahoo Finance for every number, and iterated by asking for changes: a $10,000 growth baseline since Sept 1, a Robinhood-style chart, a valuation heat map, and a Part 2 pick.</p>
+<ul style="font-size:15px;margin:6px 0 0 18px">
+<li><b>Mistake caught: inflated Sharpe ratio.</b> The first version annualized returns by compounding, which overstated Sharpe. I switched to the standard (average daily return × 252 − risk-free) ÷ volatility.</li>
+<li><b>Mistake caught: unsupported claims.</b> An early draft said Lilly's multiple was "3–4×" its peers' and quoted peer growth figures that had no source. I replaced them with the Yahoo numbers (34.7 vs 8.2–15.7).</li>
+<li><b>Mistake caught: tax claim.</b> A claim that Lilly gets special tax benefits for research could not be confirmed, so I removed it; the 10-K income-tax note is where to check.</li>
+<li><b>Mistake caught: heat map type.</b> I first made a correlation matrix of the class stocks, but the class briefing used a simple return heat map, so I replaced it with the tile wall.</li>
+<li><b>Honest DCF result.</b> My Microsoft Base case ($300) is well below the price ($439.91), so I made the pitch a small position instead of adjusting inputs to reach the price.</li>
+<li><b>Beta check.</b> My beta (LLY 0.30 holding-period; MSFT 0.87) is lower than Yahoo's 5-year monthly (LLY 0.40; MSFT 1.06) because the windows and return frequencies differ; both agree LLY is the low-market-risk stock.</li></ul>
+<p style="margin:8px 0 0;font-size:15px"><b>Key prompts I used:</b> "show the growth of a $10,000 baseline since Sept 1"; "make the chart like Robinhood's with everything selectable"; "make a valuation heat map comparing LLY with other stocks"; "heat map of all the stocks in our class portfolio" (then "not correlated, just a heat map like James's"); "pick a Part 2 stock and build the DCF"; "make the spreadsheet cleaner."</p>
+<p style="margin:8px 0 0;font-size:15px"><b>Shout-out:</b> the heat-map wall with a time slider is inspired by James's briefing, and the time-machine idea by Tess Pearson's briefing. The first version of the class heat map used layout ideas from Mrs. Merrick's October Report.</p></div></section>
+<footer>Educational class project, not investment advice. Past performance does not predict future returns.</footer></div>
+
+<script>
+const D={"rf": 0.0404, "start": "2026-09-01", "stock": {"total_return": 0.22916648685039576, "annualized_return": 1.1482595521423753, "volatility": 0.290890583937746, "beta": 0.2959297616824491, "correlation_spy": 0.19846935354086356, "sharpe": 2.635371358291783, "max_drawdown": -0.06677519916868724, "market_component": -0.013836719041673684, "residual_component": 0.24300320589206945, "start": "2026-09-01", "end": "2026-12-08", "n_days": 68}, "spy": {"total_return": -0.04675676742686441, "annualized_return": -0.16260286106596, "volatility": 0.1950897598707888, "beta": 1.0, "correlation_spy": 1.0000000000000002, "sharpe": -1.0201076741004171, "max_drawdown": -0.1145952328999218, "market_component": -0.04675676742686441, "residual_component": 0.0, "start": "2026-09-01", "end": "2026-12-08", "n_days": 68}, "full_window": {"total_return": 0.27333690987124437, "annualized_return": 0.9821791625504859, "volatility": 0.3096974080941286, "beta": 0.2563020585601632, "correlation_spy": 0.1458876865017161, "sharpe": 2.23312108402014, "max_drawdown": -0.1285903080255555, "market_component": -0.010658481457211535, "residual_component": 0.2839953913284559, "start": "2026-08-03", "end": "2026-12-08", "n_days": 89}, "series": {"dates": ["2026-08-03", "2026-08-04", "2026-08-05", "2026-08-06", "2026-08-07", "2026-08-10", "2026-08-11", "2026-08-12", "2026-08-13", "2026-08-14", "2026-08-17", "2026-08-18", "2026-08-19", "2026-08-20", "2026-08-21", "2026-08-24", "2026-08-25", "2026-08-26", "2026-08-27", "2026-08-28", "2026-08-31", "2026-09-01", "2026-09-02", "2026-09-03", "2026-09-04", "2026-09-08", "2026-09-09", "2026-09-10", "2026-09-11", "2026-09-14", "2026-09-15", "2026-09-16", "2026-09-17", "2026-09-18", "2026-09-21", "2026-09-22", "2026-09-23", "2026-09-24", "2026-09-25", "2026-09-28", "2026-09-29", "2026-09-30", "2026-10-01", "2026-10-02", "2026-10-05", "2026-10-06", "2026-10-07", "2026-10-08", "2026-10-09", "2026-10-12", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-27", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-08"], "stock": [1118.4, 1112.73, 1166.77, 1188.79, 1182.58, 1228.69, 1211.81, 1217.06, 1205.81, 1178.73, 1181.73, 1224.24, 1278.79, 1242.89, 1253.88, 1245.42, 1232.16, 1187.97, 1174.67, 1173.19, 1155.33, 1158.59, 1158.67, 1158.19, 1147.97, 1122.55, 1122.85, 1121.64, 1114.35, 1136.9, 1134.73, 1136.44, 1151.04, 1151.53, 1163.48, 1168.72, 1149.59, 1180.46, 1182.03, 1183.34, 1183.19, 1155.68, 1148.46, 1141.46, 1141.73, 1156.09, 1187.28, 1168.18, 1177.84, 1181.19, 1165.1, 1207.27, 1250.09, 1255.51, 1238.84, 1282.1, 1269.21, 1305.11, 1271.92, 1277.59, 1280.36, 1286.74, 1372.03, 1415.82, 1409.28, 1407.67, 1416.27, 1363.08, 1352.36, 1410.24, 1430.55, 1435.55, 1425.55, 1443.5, 1431.67, 1415.55, 1382.75, 1351.12, 1347.11, 1364.6, 1407.59, 1392.22, 1392.38, 1394.32, 1376.94, 1410.55, 1390.95, 1424.07, 1428.54, 1424.1], "spy": [755.79, 769.42, 767.88, 766.66, 771.34, 771.12, 768.65, 770.58, 775.95, 774.42, 770.76, 765.55, 767.15, 760.71, 763.82, 761.58, 764.01, 764.18, 769.19, 767.44, 765.15, 759.89, 763.26, 771.25, 768.28, 764.06, 760.51, 755.95, 762.4, 759.0, 755.51, 752.18, 760.71, 761.69, 773.5, 773.38, 767.81, 767.18, 771.35, 765.61, 764.2, 762.63, 763.99, 769.64, 774.83, 779.09, 777.22, 773.93, 778.57, 778.1, 778.01, 769.6, 771.79, 763.25, 766.48, 769.05, 773.09, 763.96, 759.97, 765.37, 769.66, 772.31, 769.36, 755.72, 752.1, 754.35, 766.81, 733.0, 735.29, 752.69, 749.92, 759.81, 757.12, 754.37, 739.95, 732.44, 730.2, 715.87, 689.81, 722.29, 718.78, 716.7, 728.32, 732.92, 739.05, 738.86, 739.18, 728.08, 721.14, 724.36]}}, VIDEO_URL="https://www.youtube.com/embed/uKdI8s6xe1U";
+const $=id=>document.getElementById(id),pct=(x,d=1)=>(x*100).toFixed(d)+"%",usd=(x,d=2)=>"$"+x.toLocaleString("en-US",{minimumFractionDigits:d,maximumFractionDigits:d}),cl=x=>x>=0?"pos":"neg";
+const s=D.stock,m=D.spy,ser=D.series,N=ser.dates.length,i0=ser.dates.indexOf(D.start),n=N-i0;
+const L=ser.stock.slice(i0),P=ser.spy.slice(i0),dts=ser.dates.slice(i0);
+const vL=L.map(v=>10000*v/L[0]),vS=P.map(v=>10000*v/P[0]),fin=vL[n-1],finS=vS[n-1];
+$("hv").textContent=usd(fin,0);$("h1").textContent=usd(fin,0)+" ("+(s.total_return>=0?"+":"")+pct(s.total_return)+")";$("h2").textContent=usd(finS,0)+" ("+pct(m.total_return)+")";
+$("h3").textContent=usd(fin-finS,0);$("h4").textContent="Sept 1 → "+dts[n-1]+" close · dividends reinvested · Yahoo Finance";
+$("lc").textContent=usd(ser.stock[N-1]);
+$("w1a").textContent=usd(fin,0);$("w1b").textContent=usd(finS,0);$("w2a").textContent=s.beta.toFixed(2);$("w2b").textContent=s.correlation_spy.toFixed(2);$("w2c").textContent=pct(s.max_drawdown);$("w2d").textContent=pct(m.max_drawdown);
+const ei=ser.dates.indexOf("2026-10-29"),er=ser.stock[ei]/ser.stock[ei-1]-1;$("w3").textContent="+"+pct(er);$("s1").textContent="+"+pct(er);
+$("mb").textContent=s.beta.toFixed(3);$("mb2").textContent=D.full_window.beta.toFixed(3);$("volx").textContent=pct(s.volatility,0);$("at").textContent=pct(s.total_return)+" ("+usd(fin-10000,0)+") gain";
+// growth chart
+(function(){
+const W=1000,H=innerWidth<600?560:300,Pd=6,AMT={v:10000},R={name:"ALL",a:0},CMP={on:true};
+const ranges=[["1W",5],["1M",21],["2M",42],["ALL",n],["Since earnings",null]];
+const ev=dts.indexOf("2026-10-29"),fmtD=d=>new Date(d+"T12:00:00").toLocaleDateString("en-US",{month:"short",day:"numeric",year:"numeric"});
+const GREEN="#0a8f62",RED="#d93c2f";
+$("rng").innerHTML=ranges.map(r=>`<button data-r="${r[0]}" class="${r[0]==="ALL"?"on":""}">${r[0]}</button>`).join("");
+const idx=()=>{const r=ranges.find(x=>x[0]===R.name);return r[1]===null?ev:Math.max(0,n-r[1])};
+let sv,cur,vA,vB;
+function stats(a){const l=L.slice(a),p=P.slice(a),rl=[],rp=[];for(let i=1;i<l.length;i++){rl.push(l[i]/l[i-1]-1);rp.push(p[i]/p[i-1]-1)}
+ const mean=x=>x.reduce((u,v)=>u+v,0)/x.length,ml=mean(rl),mp=mean(rp);let cv=0,vp=0,vl=0;rl.forEach((v,i)=>{cv+=(v-ml)*(rp[i]-mp);vp+=(rp[i]-mp)**2;vl+=(v-ml)**2});
+ const vol=rl.length>2?Math.sqrt(vl/(rl.length-1))*Math.sqrt(252):NaN,beta=rl.length>2&&vp?cv/vp:NaN;let pk=-1e9,dd=0;l.forEach(v=>{pk=Math.max(pk,v);dd=Math.min(dd,v/pk-1)});
+ return{ret:l[l.length-1]/l[0]-1,spy:p[p.length-1]/p[0]-1,vol,beta,dd,best:Math.max(...rl),worst:Math.min(...rl)}}
+function top(i){const a=idx(),base=vA[a]*AMT.v/10000,val=vA[i]*AMT.v/10000,ch=val-base,pc=val/base-1,up=ch>=0;
+ $("rhv").textContent=usd(val);$("rhc").className=up?"pos":"neg";$("rhc").textContent=(up?"+":"−")+usd(Math.abs(ch))+" ("+(up?"+":"")+pct(pc)+")";
+ $("rhd").textContent=i===n-1?"Since "+fmtD(dts[a])+" · as of "+fmtD(dts[i])+" close":fmtD(dts[i]);
+ if(CMP.on){const sb=vB[a]*AMT.v/10000,sval=vB[i]*AMT.v/10000;$("rhs").innerHTML=`<span class="dot sp"></span>S&amp;P 500 same money: <b>${usd(sval)}</b> (${(sval/sb-1>=0?"+":"")+pct(sval/sb-1)})`}else $("rhs").textContent="";}
+function draw(){const a=idx(),m=n-a;vA=vL;vB=vS;const A=vL.slice(a).map(v=>v/vL[a]),B=vS.slice(a).map(v=>v/vS[a]),all=CMP.on?A.concat(B):A,lo=Math.min(...all),hi=Math.max(...all),pad=(hi-lo)*.12||.01,y0=lo-pad,y1=hi+pad;
+ const x=i=>Pd+i*(W-2*Pd)/Math.max(1,m-1),y=v=>H-8-(v-y0)/(y1-y0)*(H-16),up=A[m-1]>=1,col=up?GREEN:RED;
+ const pl=(arr,c,w,d)=>`<polyline fill="none" stroke="${c}" stroke-width="${w}" stroke-linejoin="round" stroke-linecap="round" ${d?'stroke-dasharray="2 6"':""} points="${arr.map((v,i)=>x(i)+","+y(v)).join(" ")}"/>`;
+ let e="";if(ev>=a)e=`<circle cx="${x(ev-a)}" cy="${y(A[ev-a])}" r="5" fill="#fff" stroke="${col}" stroke-width="2"/><text x="${x(ev-a)-10}" y="${y(A[ev-a])-12}" text-anchor="end" font-size="13" fill="#66727e">Q3 earnings</text>`;
+ $("gc").innerHTML=`<svg id="sv" viewBox="0 0 ${W} ${H}" width="100%" style="touch-action:pan-y;display:block"><line x1="0" x2="${W}" y1="${y(1)}" y2="${y(1)}" stroke="#c9d0d6" stroke-dasharray="2 5"/>${CMP.on?pl(B,"#9aa5ae",2,true):""}${pl(A,col,2.5)}${e}<line id="vl" y1="0" y2="${H}" stroke="#14202b" stroke-opacity=".35" style="display:none"/><circle id="dot" r="6" fill="${col}" stroke="#fff" stroke-width="2" style="display:none"/></svg>`;
+ sv=$("sv");$("rh").style.setProperty("--c",col);cur=n-1;top(n-1);
+ const mv=e=>{const r=sv.getBoundingClientRect(),px=(e.clientX-r.left)/r.width*W,i=Math.max(0,Math.min(m-1,Math.round((px-Pd)/((W-2*Pd)/Math.max(1,m-1)))));
+  const v=$("vl"),d=$("dot");v.setAttribute("x1",x(i));v.setAttribute("x2",x(i));v.style.display="";d.setAttribute("cx",x(i));d.setAttribute("cy",y(A[i]));d.style.display="";top(a+i)};
+ sv.onpointermove=mv;sv.onpointerdown=mv;sv.onpointerleave=()=>{$("vl").style.display="none";$("dot").style.display="none";top(n-1)};
+ const st=stats(a),f=(v,k)=>isNaN(v)?"n/a":k==="p"?(v>=0?"+":"")+pct(v):k==="u"?pct(v,0):v.toFixed(2);
+ $("rhr").innerHTML=[["LLY return",f(st.ret,"p")],["S&P 500 return",f(st.spy,"p")],["Lead",f(st.ret-st.spy,"p")],["Volatility (ann.)",f(st.vol,"u")],["Beta vs SPY",f(st.beta)],["Max drawdown",f(st.dd,"p")],["Best day",f(st.best,"p")],["Worst day",f(st.worst,"p")]].map(r=>`<div><span>${r[0]}</span><b>${r[1]}</b></div>`).join("");
+ $("gsrc").textContent=`Source: Yahoo Finance daily adjusted close (dividends reinvested), ${dts[a]} to ${dts[n-1]}. Pick a range, change the amount, or turn the S&P 500 line on and off. Drag across the chart to read any day. Statistics recalculate for the range you pick. Short ranges have few data points, so treat their volatility and beta loosely.`;}
+$("rng").onclick=e=>{const b=e.target.closest("button");if(!b)return;R.name=b.dataset.r;[...$("rng").children].forEach(c=>c.classList.toggle("on",c===b));draw()};
+$("amt").oninput=e=>{const v=parseFloat(e.target.value);AMT.v=v>0?v:10000;top(cur)};
+$("chips").onclick=e=>{const b=e.target.closest("button");if(!b)return;AMT.v=+b.dataset.v;$("amt").value=AMT.v;top(cur)};
+$("cmp").onchange=e=>{CMP.on=e.target.checked;draw()};
+draw();})();
+// key moments
+(function(){const rows=[["2026-09-01","Start: $10,000 invested"],["2026-10-29","Q3 earnings beat, guidance raised"]];
+let hi=0,hd="";vL.forEach((v,i)=>{if(v>hi){hi=v;hd=dts[i];}});rows.push([hd,"Portfolio high: "+usd(hi,0)]);let lo=1e9,ld="";vL.forEach((v,i)=>{if(v<lo){lo=v;ld=dts[i];}});rows.push([ld,"Portfolio low: "+usd(lo,0)]);
+rows.sort();$("ev").innerHTML="<tr><th>Date</th><th>Moment</th><th>LLY value</th><th>SPY value</th></tr>"+rows.map(r=>{const i=dts.indexOf(r[0]);return `<tr><td>${r[0]}</td><td>${r[1]}</td><td>${usd(vL[i],0)}</td><td>${usd(vS[i],0)}</td></tr>`}).join("");})();
+// risk
+$("kp").innerHTML=[["Total return",pct(s.total_return),"SPY "+pct(m.total_return),cl(s.total_return)],["Volatility",pct(s.volatility),"SPY "+pct(m.volatility),""],["Beta",s.beta.toFixed(2),"Yahoo 5Y: 0.40",""],["Sharpe",s.sharpe.toFixed(2),"SPY "+m.sharpe.toFixed(2),""],["Max drawdown",pct(s.max_drawdown),"SPY "+pct(m.max_drawdown),"neg"],["Correlation",s.correlation_spy.toFixed(2),"with SPY",""]].map(k=>`<div class="kpi"><span>${k[0]}</span><b class="${k[3]}">${k[1]}</b><i>${k[2]}</i></div>`).join("");
+$("stats").innerHTML="<tr><th></th><th>LLY</th><th>SPY</th></tr>"+[["Total return",pct(s.total_return),pct(m.total_return)],["Volatility (ann.)",pct(s.volatility),pct(m.volatility)],["Beta",s.beta.toFixed(2),"1.00"],["Sharpe",s.sharpe.toFixed(2),m.sharpe.toFixed(2)],["Max drawdown",pct(s.max_drawdown),pct(m.max_drawdown)]].map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td></tr>`).join("");
+(function(){const a=s.market_component,b=s.residual_component,t=Math.abs(a)+Math.abs(b);$("attr").innerHTML=`<div style="display:flex;height:30px;border-radius:6px;overflow:hidden;font-size:12px;color:#fff"><div style="width:${Math.abs(a)/t*100}%;min-width:90px;background:#8aa89a;padding:6px 8px">Market ${pct(a)}</div><div style="flex:1;background:#0b5d43;padding:6px 8px">Sector + company ${pct(b)}</div></div><p class="src">Market part = beta × SPY return (${s.beta.toFixed(2)} × ${pct(m.total_return)}). Everything else (healthcare sector moves + Lilly-specific news such as earnings) is the remainder. Separating sector from company needs a sector ETF such as XLV.</p>`;})();
+(function(){const W=980,H=150,Pd=44;const dd=a=>{let pk=0;return a.map(v=>{pk=Math.max(pk,v);return v/pk-1;});};const a=dd(L),b=dd(P),lo=Math.min(...a,...b,-.01),x=i=>Pd+i*(W-2*Pd)/(n-1),y=v=>10+(v/lo)*(H-30);
+const ln=(arr,c)=>`<polyline fill="none" stroke="${c}" stroke-width="2" points="${arr.map((v,i)=>x(i)+","+y(v)).join(" ")}"/>`;
+$("dd").innerHTML=`<svg viewBox="0 0 ${W} ${H}" width="100%"><line x1="${Pd}" x2="${W-Pd}" y1="10" y2="10" stroke="#ccd"/>${ln(b,"#8f9c95")}${ln(a,"#b3261e")}<text x="6" y="14" font-size="11">0%</text><text x="6" y="${y(lo)+4}" font-size="11">${pct(lo,0)}</text></svg><p class="src">Red = LLY, grey = SPY.</p>`;})();
+(function(){const WD={"dates":["8/31","9/1","9/2","9/3","9/4","9/8","9/9","9/10","9/11","9/14","9/15","9/16","9/17","9/18","9/21","9/22","9/23","9/24","9/25","9/28","9/29","9/30","10/1","10/2","10/5","10/6","10/7","10/8","10/9","10/12","10/13","10/14","10/15","10/16","10/19","10/20","10/21","10/22","10/23","10/26","10/27","10/28","10/29","10/30","11/2","11/3","11/4","11/5","11/6","11/9","11/10","11/11","11/12","11/13","11/16","11/17","11/18","11/19","11/20","11/23","11/24","11/25","11/27","11/30","12/1","12/2","12/3","12/4","12/7","12/8"],"px":{"CROX":[120.38,115.28,115.79,116.01,117.53,114.35,111.09,108.83,112.48,111.49,111.48,115.4,123.0,122.24,123.69,124.58,124.62,123.44,126.14,122.36,122.63,117.31,119.24,118.09,118.19,120.22,115.2,116.84,114.98,116.9,117.53,117.54,124.77,123.14,120.18,121.37,118.49,120.99,119.23,118.85,119.5,119.69,150.26,150.52,153.13,153.61,159.84,152.93,151.86,160.23,159.66,159.98,156.88,163.72,160.01,158.79,162.76,157.31,154.67,157.78,159.24,159.93,162.02,160.93,162.03,163.43,164.61,161.09,156.98,157.34],"NVDA":[220.78,217.44,224.41,228.45,230.36,225.73,223.67,218.36,218.29,210.96,212.17,213.9,219.34,222.27,227.38,228.87,225.51,224.58,225.07,228.86,227.21,228.38,230.86,233.95,238.9,239.24,237.47,230.48,229.28,226.32,228.52,221.3,217.23,214.13,217.09,216.47,221.97,212.21,210.96,216.0,217.94,215.38,213.66,204.64,202.06,206.69,200.13,181.6,186.64,178.67,168.89,173.73,166.19,162.85,156.14,155.46,150.96,145.98,125.53,165.05,155.38,149.3,150.49,152.55,156.67,151.72,150.57,138.81,130.87,129.86],"PLTR":[186.38,179.92,169.46,182.53,174.33,170.3,169.53,165.86,167.23,173.31,172.56,174.34,176.24,177.64,183.09,184.99,191.79,192.59,189.67,187.48,186.97,187.05,190.04,188.75,189.4,192.07,194.12,198.78,209.05,209.0,208.67,200.97,200.5,186.03,194.15,192.6,201.72,196.19,196.75,198.84,198.73,196.81,196.42,184.11,178.34,175.4,171.7,154.99,160.38,169.2,168.82,172.4,171.58,167.99,160.39,156.56,156.67,153.68,143.49,159.36,161.18,163.59,172.17,168.39,180.55,183.84,181.77,177.92,177.56,184.42],"LLY":[1156.73,1160.0,1160.08,1159.6,1149.36,1123.91,1124.21,1123.0,1115.7,1138.28,1136.11,1137.82,1152.44,1152.93,1164.89,1170.14,1150.99,1181.89,1183.46,1184.78,1184.63,1157.08,1149.85,1142.85,1143.12,1157.49,1188.72,1169.6,1179.27,1182.62,1166.51,1208.74,1251.61,1257.03,1240.34,1283.66,1270.75,1306.69,1273.46,1279.14,1281.91,1288.3,1373.7,1417.54,1410.99,1409.38,1417.99,1364.73,1354.0,1411.95,1432.29,1437.29,1427.28,1443.5,1431.67,1415.55,1382.75,1351.12,1347.11,1364.6,1407.59,1392.22,1392.38,1394.32,1376.94,1410.55,1390.95,1424.07,1428.54,1424.1],"AAPL":[316.85,325.13,324.96,328.21,319.97,316.22,315.34,326.57,332.27,333.08,331.34,332.41,337.0,336.13,338.98,339.75,337.02,335.92,341.07,338.4,329.4,333.02,330.32,333.69,332.89,333.63,336.67,340.42,336.64,340.97,341.27,342.96,342.0,343.46,342.94,339.5,343.99,348.22,347.73,343.91,347.1,343.83,348.91,344.63,338.32,331.9,349.51,344.17,342.37,350.69,348.51,355.63,354.88,356.27,352.78,351.91,352.45,349.21,342.56,349.08,354.07,355.58,358.54,354.0,351.19,350.95,346.85,345.87,349.46,354.05],"GILD":[146.34,149.92,149.61,151.22,151.0,146.64,145.65,144.81,143.72,146.41,146.3,147.68,150.89,150.11,150.56,152.67,151.37,149.69,150.93,152.21,151.28,149.05,147.5,144.74,144.63,144.23,146.85,147.1,151.17,150.43,147.92,153.54,157.37,156.19,153.07,156.51,153.57,157.19,156.04,158.69,159.08,159.2,165.61,170.68,170.33,167.47,174.48,167.57,166.89,169.32,170.87,169.73,167.95,168.08,167.58,170.26,168.98,166.53,166.43,170.59,178.29,176.74,177.0,175.06,174.36,174.21,171.8,174.92,173.35,171.72],"WMT":[104.87,105.92,106.09,108.42,107.14,106.05,105.83,105.73,107.15,109.08,108.09,107.5,106.79,106.73,107.44,110.12,110.53,107.59,107.98,108.73,106.8,103.92,104.26,104.26,105.07,107.2,108.16,110.56,111.35,113.08,112.28,116.16,117.87,118.81,118.7,117.85,117.8,121.12,119.89,120.29,119.32,118.77,121.25,123.51,127.69,124.86,129.17,127.72,125.52,125.66,125.55,125.67,126.19,128.09,128.41,127.52,127.36,126.04,127.95,129.58,132.31,131.94,133.13,130.03,127.35,126.64,126.04,126.76,125.72,126.31],"JNJ":[265.85,271.19,275.21,278.43,275.23,269.12,267.08,266.35,265.58,266.32,267.2,267.28,270.22,269.99,269.47,269.19,269.17,270.68,271.22,271.95,267.57,264.74,258.66,256.03,252.93,254.78,258.45,256.48,261.44,263.73,248.61,253.91,253.28,255.56,253.79,259.36,257.78,267.61,263.81,266.3,268.73,271.04,275.2,273.2,270.56,266.17,276.32,272.32,276.22,282.11,280.78,280.41,283.52,285.75,282.55,278.7,272.7,267.14,270.47,270.05,276.46,273.94,275.51,270.96,265.81,267.53,264.38,268.29,267.91,267.84],"CVX":[206.14,211.05,211.78,211.32,208.6,209.8,213.81,212.76,214.06,212.17,217.77,211.54,211.57,209.51,203.67,202.41,205.51,205.65,204.45,206.37,204.38,204.21,207.1,206.69,206.47,207.58,205.15,211.55,211.98,215.0,217.73,222.04,219.32,224.99,224.37,225.71,226.78,226.68,233.21,232.01,228.23,229.2,231.46,235.52,227.77,225.27,216.96,212.93,212.61,210.78,211.22,213.28,216.35,219.89,217.14,216.13,205.88,206.5,208.37,206.17,208.73,210.95,212.45,211.99,213.61,215.67,212.33,212.31,212.02,212.45],"ORCL":[149.12,141.32,145.75,154.04,158.78,162.52,161.63,152.94,150.28,144.79,140.35,143.16,150.59,147.61,148.56,149.2,144.56,139.54,137.1,132.6,137.79,137.3,138.07,142.3,142.48,144.77,143.56,135.69,141.4,137.39,143.2,130.55,134.47,128.23,129.59,131.14,129.13,125.54,126.16,126.06,130.53,144.54,139.56,130.67,119.22,126.19,123.73,115.16,116.1,119.79,117.98,128.38,127.11,125.35,119.09,115.0,113.89,110.57,101.19,113.68,109.5,103.88,107.13,110.44,109.23,107.19,107.69,97.52,94.8,97.18],"ELF":[109.05,105.54,107.36,107.41,109.67,104.31,100.08,95.76,96.91,96.76,95.47,93.41,93.32,96.44,97.79,102.12,100.78,100.57,99.51,101.8,101.7,100.97,104.09,104.68,103.75,102.79,105.03,105.96,109.23,109.94,108.16,108.13,116.11,113.54,113.48,114.74,113.78,114.99,114.24,112.94,113.17,115.41,112.95,111.69,110.68,111.5,113.63,109.85,116.14,119.35,118.51,118.46,113.53,117.98,115.95,111.21,113.77,108.93,103.47,107.68,108.05,108.93,112.98,115.72,119.88,119.99,125.23,123.65,119.77,123.16],"AVGO":[370.34,369.68,367.24,357.16,357.9,368.56,364.38,360.83,361.99,344.72,339.27,339.51,347.3,357.61,362.66,364.54,354.99,350.36,352.81,349.57,355.1,351.19,343.64,355.14,362.51,375.81,376.51,360.14,361.54,354.73,357.31,346.25,344.33,328.75,334.59,334.37,337.8,323.24,321.68,329.17,342.33,351.81,345.0,326.08,322.23,332.13,325.48,291.53,293.69,319.48,331.98,345.22,364.36,347.01,333.4,341.6,354.05,346.65,304.41,313.55,301.08,300.86,312.34,324.3,341.86,340.36,344.08,317.18,310.22,312.04],"CEG":[274.77,280.31,290.04,285.05,298.96,299.05,293.9,285.97,284.75,264.57,259.89,259.53,262.8,254.71,262.11,263.46,263.88,261.62,263.27,260.43,264.58,254.02,258.92,257.49,267.62,300.4,299.59,285.07,298.07,293.89,295.79,279.54,275.0,271.37,263.19,258.84,270.74,255.21,253.45,252.48,258.98,258.08,264.58,262.38,257.25,263.4,245.72,239.65,249.95,276.09,267.76,274.73,282.4,280.2,277.82,268.07,262.74,252.03,237.41,251.72,244.84,235.28,238.1,239.7,253.43,261.14,263.5,248.05,243.23,240.12],"TTWO":[219.7,216.68,216.14,214.13,214.69,213.29,211.14,216.96,215.47,222.91,211.91,211.81,210.62,205.45,209.92,205.53,206.32,202.98,201.44,202.35,202.78,207.5,203.62,202.73,203.46,202.53,204.01,209.37,213.44,208.82,200.32,201.23,209.38,205.28,204.92,206.7,206.16,207.81,203.69,203.35,201.28,195.29,193.39,190.17,192.1,194.99,208.9,213.36,214.87,207.4,224.64,231.31,226.95,227.82,213.47,203.93,216.61,208.65,210.0,209.36,220.41,227.34,230.22,237.61,240.78,240.29,229.2,232.38,232.03,237.24],"SOFI":[17.88,17.05,17.84,18.51,18.22,18.01,17.33,17.21,17.32,17.65,17.07,16.84,16.73,16.96,16.97,17.16,16.55,16.8,16.58,15.93,15.91,15.72,15.84,15.77,15.92,15.76,15.66,15.61,15.8,15.23,15.24,14.22,15.09,14.55,14.3,14.68,14.9,14.77,14.61,14.46,16.4,17.14,17.61,16.76,16.6,16.77,17.38,16.04,16.21,16.75,16.37,16.27,15.63,15.42,14.85,14.28,14.11,13.53,12.48,13.09,12.86,13.07,13.37,13.48,13.85,13.78,13.48,12.94,12.69,13.08],"NBIX":[154.03,156.76,157.79,158.35,155.64,155.13,155.14,156.57,156.22,157.22,150.02,149.5,151.83,146.23,143.96,142.25,139.49,138.94,138.4,140.44,138.35,141.84,140.71,143.18,144.21,145.51,143.47,141.25,142.44,141.37,135.13,135.91,136.95,135.71,136.98,142.0,141.31,143.29,142.7,145.87,146.0,145.53,146.38,146.1,145.35,164.85,166.05,159.76,164.63,168.86,169.14,174.41,169.4,167.4,165.31,165.92,162.86,156.59,150.57,158.08,163.47,166.0,165.18,166.82,166.96,172.99,172.54,174.66,165.43,163.65],"MSFT":[506.31,500.05,495.86,509.14,498.74,493.0,490.7,491.49,494.67,504.44,496.16,489.35,496.79,492.83,500.64,497.04,499.62,496.97,515.17,508.24,507.98,511.91,511.81,516.53,524.17,528.28,528.74,521.6,534.04,540.11,542.4,532.66,538.4,528.03,532.49,530.84,531.92,520.08,523.5,531.57,530.31,529.99,529.12,520.9,506.14,519.99,554.73,534.9,529.59,544.13,532.13,520.13,521.99,522.87,516.99,505.26,507.31,498.3,484.52,492.5,496.13,489.93,492.85,487.2,475.46,476.54,467.11,450.0,458.57,476.88],"SPX":[7686.14,7631.47,7666.6,7747.71,7718.6,7673.52,7636.36,7591.7,7656.98,7619.98,7585.73,7551.81,7637.76,7650.5,7764.7,7764.64,7706.03,7704.13,7743.41,7683.69,7670.84,7651.54,7666.45,7722.72,7773.95,7818.93,7801.77,7765.36,7811.54,7807.24,7805.45,7718.94,7744.06,7659.44,7690.73,7712.57,7757.17,7663.43,7623.68,7676.77,7722.6,7743.98,7720.39,7580.07,7541.4,7568.92,7688.62,7353.73,7376.86,7549.94,7520.93,7619.38,7592.4,7561.67,7416.59,7340.53,7323.63,7175.83,6910.39,7237.17,7201.09,7182.78,7297.49,7344.73,7404.2,7401.26,7405.98,7297.07,7222.54,7257.08]},"own":{"CROX":"Leo","NVDA":"Lillian, Coley","PLTR":"Brandon","LLY":"Girish","AAPL":"Sam","GILD":"Ella","WMT":"dhilan","JNJ":"James","CVX":"Alberto","ORCL":"Felix","ELF":"Tess","AVGO":"Riley","CEG":"Gabby","TTWO":"Andres","SOFI":"Peter","NBIX":"Owen"},"names":{"CROX":"Crocs","NVDA":"NVIDIA","PLTR":"Palantir","LLY":"Eli Lilly","AAPL":"Apple","GILD":"Gilead","WMT":"Walmart","JNJ":"Johnson & Johnson","CVX":"Chevron","ORCL":"Oracle","ELF":"e.l.f. Beauty","AVGO":"Broadcom","CEG":"Constellation Energy","TTWO":"Take-Two","SOFI":"SoFi","NBIX":"Neurocrine","MSFT":"Microsoft"}};
+const $=id=>document.getElementById(id),D=WD.dates,P=WD.px,END=D.length-1;
+const MON=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],lb=i=>{const[m,d]=D[i].split("/");return MON[m-1]+" "+d};
+const rt=(k,i)=>(P[k][i]/P[k][1]-1)*100,f=(v,d=1)=>{const x=+v.toFixed(d);return(x>0?"+":x<0?"\u2212":"")+Math.abs(x).toFixed(d)+"%"};
+function heat(r){const a=Math.min(Math.abs(r)/25,1);return `color-mix(in srgb, ${r>=0?"#0a8f62":"#d93c2f"} ${Math.round(14+a*76)}%, #fff)`}
+const ks=Object.keys(P).filter(k=>k!=="SPX").sort((a,b)=>rt(b,END)-rt(a,END));
+const wall=$("wall");wall.innerHTML=ks.map(k=>`<button class="tile ${k==="MSFT"?"alt":""}" data-k="${k}"><span class="tk">${k}</span><span><span class="rt"></span><br><span class="own">${k==="MSFT"?"Part 2 pick":WD.own[k]}</span></span></button>`).join("");
+let cur=END;
+function paint(i){cur=i;$("wwhen").textContent=lb(i);$("wrng").value=i;wall.querySelectorAll(".tile").forEach(b=>{const r=rt(b.dataset.k,i);b.style.background=heat(r);b.style.color=Math.abs(r)>15?"#0b1420":"var(--ink)";b.querySelector(".rt").textContent=f(r);b.title=WD.names[b.dataset.k]+" "+f(r)+" on "+lb(i)});
+ const cl=ks.filter(k=>k!=="MSFT"),up=cl.filter(k=>rt(k,i)>0).length,avg=cl.reduce((s,k)=>s+rt(k,i),0)/cl.length;
+ $("wread").innerHTML=`On <b>${lb(i)}</b>: ${up} of 16 class stocks are up since Sept 1, the equal-weight class average is <b>${f(avg)}</b>, and the S&amp;P 500 is <b>${f(rt("SPX",i))}</b>. Eli Lilly is <b>${f(rt("LLY",i))}</b>, ranked <b>#${cl.slice().sort((a,b)=>rt(b,i)-rt(a,i)).indexOf("LLY")+1} of 16</b>.`}
+paint(END);$("wrng").oninput=e=>{stop();paint(+e.target.value)};
+let tm=null;function stop(){clearInterval(tm);tm=null;$("wplay").innerHTML="&#9654; Play"}
+$("wplay").onclick=()=>{if(tm){stop();return}let i=cur>=END?1:cur;$("wplay").innerHTML="&#10074;&#10074; Pause";paint(i);tm=setInterval(()=>{i++;paint(i);if(i>=END)stop()},110)};
+wall.onclick=e=>{const b=e.target.closest(".tile");if(!b)return;const k=b.dataset.k;$("wread").innerHTML=`<b>${k}</b> (${WD.names[k]}${k==="MSFT"?"":", "+WD.own[k]}): <b>${f(rt(k,cur))}</b> since Sept 1 as of ${lb(cur)}; S&amp;P 500 ${f(rt("SPX",cur))}.`};
+})();
+// valuation table
+$("vtab").innerHTML=`<tr><th></th><th>P/E (trailing)</th><th>P/E (forward)</th><th>EV/EBITDA</th><th>Beta (5Y)</th></tr>
+<tr class="me"><td>LLY today (12/9)</td><td>46.2</td><td>28.2</td><td>34.7</td><td>0.40</td></tr>
+<tr class="me"><td>LLY when we bought (9/30)</td><td>38.8</td><td>24.5</td><td>30.2</td><td>—</td></tr>
+<tr><td>Novo Nordisk (NVO)</td><td>9.5</td><td>11.8</td><td>8.2</td><td>0.38</td></tr>
+<tr><td>Merck (MRK)</td><td>118.5*</td><td>15.3</td><td>10.0</td><td>0.22</td></tr>
+<tr><td>Pfizer (PFE)</td><td>37.1</td><td>9.7</td><td>15.7</td><td>0.28</td></tr>`;
+(function(){const t=$("vtab"),rows=[...t.rows].slice(1),cmp=rows.filter(r=>!r.textContent.includes("bought"));
+for(let c=1;c<=4;c++){const vals=cmp.map(r=>parseFloat(r.cells[c].textContent.replace("*",""))),sorted=[...vals].sort((a,b)=>a-b);
+ cmp.forEach((r,i)=>{const k=sorted.indexOf(vals[i])/(sorted.length-1),el=r.cells[c];el.style.background=k<.5?`rgba(11,143,98,${(.5-k)*.9})`:`rgba(217,60,47,${(k-.5)*.9})`;el.style.fontWeight=r.classList.contains("me")?"700":"500"})}
+rows.forEach(r=>r.classList.remove("me"));rows.forEach(r=>{r.cells[0].style.fontWeight=r.textContent.includes("LLY")?"700":"400"});
+t.insertAdjacentHTML("afterend",'<p class="src">Heat map: green = lowest of the four stocks (cheaper, or less market risk), red = highest (pricier or more market-sensitive). Colors rank the four stocks within each column, so one extreme value, like Merck’s trailing P/E, does not wash out the others. *Merck’s trailing earnings are depressed by one-time charges.</p>')})();
+// price target
+(function(){const eps=ser.stock[N-1]/28.23*1.2;$("eps").value=eps.toFixed(2);function t(){const e=parseFloat($("eps").value),px=ser.stock[N-1];const c=[["Bear","pb"],["Base","pm"],["Bull","pu"]].map(x=>{const v=e*parseFloat($(x[1]).value);return [x[0],v,v/px-1]});
+$("tg").innerHTML=c.map(x=>`<div class="kpi"><span>${x[0]} target</span><b>${usd(x[1],0)}</b><i class="${cl(x[2])}">${pct(x[2])} vs ${usd(px,0)}</i></div>`).join("");$("vt").textContent=usd(c[1][1],0);$("vtu").textContent=pct(c[1][2])+" vs last close (base case)";}
+["eps","pb","pm","pu"].forEach(id=>$(id).oninput=t);t();})();
+// financial bars
+function bars(el,title,vals,fmt){const mx=Math.max(...vals.map(Math.abs),1),W=300,H=170,lab=["FY2024","FY2025","FY2026"];$(el).innerHTML=`<svg viewBox="0 0 ${W} ${H}" width="100%"><text x="0" y="14" font-size="13" font-weight="700">${title}</text>${vals.map((v,i)=>{const h=Math.abs(v)/mx*78,yb=v<0?118:118-h;return `<rect x="${24+i*90}" y="${v<0?118:118-h}" width="60" height="${h}" rx="4" fill="${v<0?"#b3261e":"#0b5d43"}"/><text x="${54+i*90}" y="${(v<0?118+h+14:118-h-6)}" font-size="12" text-anchor="middle">${fmt(v)}</text><text x="${54+i*90}" y="${H-6}" font-size="11" text-anchor="middle" fill="#5b6a62">${lab[i]}</text>`}).join("")}</svg>`;}
+bars("fc1","Revenue ($B)",[245.12,281.72,331.84],v=>v.toFixed(1));bars("fc2","Operating margin",[44.6,45.6,46.8],v=>v.toFixed(1)+"%");bars("fc3","Free cash flow ($B)",[74.07,71.61,66.99],v=>v.toFixed(1));
+// DCF engine
+const CASES={Bear:{g:.09,mar:.40,w:.105,gt:.02,rr:.46},Base:{g:.14,mar:.46,w:.095,gt:.03,rr:.25},Bull:{g:.18,mar:.48,w:.09,gt:.035,rr:.15}};const SH={rev:331840,tax:.197,nd:69420,sh:7430,px:439.91};let cur="Base";
+const FL=[["rev","Base revenue ($M)"],["g","Revenue growth"],["mar","EBIT margin"],["w","Discount rate"],["gt","Long-term growth"],["tax","Tax rate"],["rr","Reinvestment % NOPAT"],["nd","Net debt ($M)"],["sh","Shares (M)"],["px","Current price ($)"]];
+const val=(p,w=p.w,gt=p.gt)=>{let r=p.rev,pv=0,f=0;for(let t=1;t<=5;t++){r*=1+p.g;f=r*p.mar*(1-p.tax)*(1-p.rr);pv+=f/Math.pow(1+w,t);}return(pv+f*(1+gt)/(w-gt)/Math.pow(1+w,5)-p.nd)/p.sh;};
+const params=c=>Object.assign({},SH,CASES[c]);$("ctabs").innerHTML=Object.keys(CASES).map(c=>`<button>${c}</button>`).join("");
+document.querySelectorAll("#ctabs button").forEach(b=>b.onclick=()=>{cur=b.textContent;draw();});
+function draw(){const p=params(cur);$("dcfin").innerHTML=FL.map(f=>`<div><label>${f[1]}</label><input type="number" step="any" data-k="${f[0]}" value="${p[f[0]]}"></div>`).join("");document.querySelectorAll("#dcfin input").forEach(e=>e.oninput=()=>{const k=e.dataset.k,v=parseFloat(e.value);if(k in SH)SH[k]=v;else CASES[cur][k]=v;upd();});upd();}
+function upd(){document.querySelectorAll("#ctabs button").forEach(b=>b.classList.toggle("on",b.textContent===cur));const p=params(cur),v=val(p);$("dv").textContent=usd(v);$("du").textContent=pct(v/p.px-1);$("du").className=cl(v-p.px);
+$("wd").textContent=usd(val(params("Base")));
+const vs=Object.keys(CASES).map(c=>[c,val(params(c))]),mx=Math.max(...vs.map(x=>x[1]),p.px)*1.2,W=900,sc=x=>Math.max(0,x)/mx*(W-200);
+$("ff").innerHTML=`<svg viewBox="0 0 ${W} 120" width="100%" style="margin-top:12px">${vs.map((x,i)=>`<rect x="60" y="${8+i*30}" width="${sc(x[1])}" height="22" rx="4" fill="${["#b3261e","#0b5d43","#2f8f6b"][i]}"/><text x="4" y="${24+i*30}" font-size="13">${x[0]}</text><text x="${68+sc(x[1])}" y="${24+i*30}" font-size="13" font-weight="700">${usd(x[1])}</text>`).join("")}<line x1="${60+sc(p.px)}" x2="${60+sc(p.px)}" y1="0" y2="100" stroke="#12211a" stroke-dasharray="4"/><text x="${64+sc(p.px)}" y="112" font-size="12">price ${usd(p.px)}</text></svg>`;
+const ws=[-.01,-.005,0,.005,.01].map(d=>p.w+d),gs=[-.01,-.005,0,.005,.01].map(d=>p.gt+d);
+$("sens").innerHTML="<tr><th>WACC \\ g</th>"+gs.map(g=>`<th>${pct(g)}</th>`).join("")+"</tr>"+ws.map(w=>`<tr><td><b>${pct(w)}</b></td>${gs.map(g=>{const x=w>g?val(p,w,g):NaN;return `<td style="background:${x>=p.px?"#dcefe5":"#fbe9e7"}">${isNaN(x)?"—":usd(x)}</td>`}).join("")}</tr>`).join("");
+const d=parseFloat($("rate").value)/100,rv=val(p,p.w+d);$("rv").textContent=(d*100).toFixed(2);$("rval").textContent=usd(rv);$("rchg").textContent=pct(rv/v-1)+" vs base";
+const sd=parseFloat($("sd").value),lv=val(params("Base"));$("mt").innerHTML=isNaN(sd)?"—":(Math.abs(sd-lv)<0.005?'<span class="ok">✓ matches</span>':'<span class="bad">✗ off by '+(lv-sd).toFixed(2)+"</span>");
+const e=163.19e3,i=parseFloat($("intx").value);$("cov").textContent=i>0?(e/(i*1e3)).toFixed(1)+"×":"—";
+const sp=parseFloat($("pv").value)/100,bp=parseFloat($("pbeta").value),nsv=parseFloat($("nsv").value)/100,nsb=parseFloat($("nsb").value),rho=parseFloat($("pc").value),w2=parseFloat($("pw").value)/100;
+$("nv").textContent=pct(Math.sqrt((1-w2)**2*sp**2+w2**2*nsv**2+2*w2*(1-w2)*rho*sp*nsv));$("ov").textContent=pct(sp);$("nb").textContent=((1-w2)*bp+w2*nsb).toFixed(2);$("ob").textContent=bp.toFixed(2);}
+document.querySelectorAll("#rate,#sd,#intx,#pv,#pbeta,#nsv,#nsb,#pc,#pw").forEach(e=>e.addEventListener("input",upd));draw();
+
+(function(){const rows=[];for(let i=1;i<N;i++){const sr=ser.spy[i]/ser.spy[i-1]-1,lr=ser.stock[i]/ser.stock[i-1]-1;if(sr<-0.01&&i>=i0+1)rows.push([ser.dates[i],sr,lr]);}
+rows.sort((a,b)=>a[1]-b[1]);const as=rows.reduce((a,r)=>a+r[1],0)/rows.length,al=rows.reduce((a,r)=>a+r[2],0)/rows.length;
+$("dn").innerHTML="<tr><th>Date</th><th>SPY</th><th>LLY</th></tr>"+rows.slice(0,5).map(r=>`<tr><td>${r[0]}</td><td class="neg">${pct(r[1])}</td><td class="${cl(r[2])}">${pct(r[2])}</td></tr>`).join("")+`<tr class="me"><td>Average of all ${rows.length} such days</td><td>${pct(as)}</td><td>${pct(al)}</td></tr>`;
+$("dns").textContent="LLY cushioned most drops but still fell almost as much as SPY on some days. Some of the average gain comes from the post-earnings run-up around 10/30.";})();
+function be(){const c=parseFloat($("pcut").value)/100,b=1/(1-c)-1;$("pcv").textContent=Math.round(c*100)+"%";$("bev").textContent=pct(b);$("bex").textContent=(0.53/b).toFixed(1)+"× ";$("cush").textContent=(0.53/(1/0.85-1)).toFixed(1)+"×";}
+$("pcut").oninput=be;be();
+if(VIDEO_URL)$("vid").innerHTML=`<iframe src="${VIDEO_URL}" width="100%" height="420" style="border:0;border-radius:10px" allowfullscreen></iframe>`;
+
+(function(){const L=[...document.querySelectorAll("nav a")],S=L.map(a=>document.querySelector(a.getAttribute("href")));
+function f(){let k=0;S.forEach((e,i)=>{if(e&&e.getBoundingClientRect().top<160)k=i});L.forEach((a,i)=>a.classList.toggle("on",i===k))}
+addEventListener("scroll",f,{passive:true});f()})();
+</script></body></html>
